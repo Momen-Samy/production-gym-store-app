@@ -1,0 +1,43 @@
+# Runs the production image locally, with its own Postgres: docker compose up --build
+# The store is then on http://localhost:3000. Secrets come from backend/.env.
+services:
+  db:
+    image: postgres:18-alpine
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    environment:
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+      POSTGRES_DB: ${DB_NAME:-gym_shop}
+    ports:
+      - "127.0.0.1:${DOCKER_DB_PORT:-5433}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", 'pg_isready -U "$${DB_USER:-$${POSTGRES_USER:-postgres}}" -d "$${DB_NAME:-$${POSTGRES_DB:-gym_shop}}"']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file:
+      - ./backend/.env
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DB_HOST: db
+      DB_PORT: 5432
+      APP_URL: http://localhost:3000
+      CLIENT_ORIGIN: http://localhost:3000
+      BETTER_AUTH_URL: http://localhost:3000
+    ports:
+      - "127.0.0.1:3000:3000"
+
+volumes:
+  pgdata:

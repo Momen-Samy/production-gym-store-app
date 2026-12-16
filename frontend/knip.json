@@ -1,0 +1,6 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "ignore": ["app/lib/api.server.ts", "app/components/ui/**"],
+  "entry": ["server.mjs", "e2e/**/*.ts", "playwright.config.ts"],
+  "ignoreDependencies": ["@react-router/node"]
+}

@@ -1,0 +1,48 @@
+{
+"products": [
+	{
+		"product_id" : "cfbb7efb-1e41-4fb2-8f4a-05d9c2e544c3",
+		"title" : "Figure-8 Straps",
+		"description" : "The RPE Figure-8 Straps V2.0 deliver unmatched grip and wrist stability for heavy pulling movements. Built from thick cotton with soft padding, they keep your hands locked to the bar without cutting into your skin. The new rubber RPE logo patch adds both durability and a clean, bold look. Perfect for deadlifts, rows, and all max-effort lift",
+		"price" : 400.00,
+		"price_after_discount" : 359.00,
+		"collection" : "unique",
+		"is_active" : true
+	},
+	{
+		"product_id" : "536bfcfe-e170-4065-b39f-9c5d4aa06c90",
+		"title" : "ELBOW WRAPS (PAIR)",
+		"description" : "Built for heavy pressing and solid joint stability, the RPE Elbow Wraps provide firm, adjustable compression to support your performance and reduce unnecessary strain during training. At 150cm long, they offer a balanced mix of support and flexibility for both regular sessions and max attempts. Made from durable elastic with reinforced stitching and a secure Velcro closure, they deliver a tight, reliable fit that stays in place every set.",
+		"price" : 450.00,
+		"price_after_discount" : 399.00,
+		"collection" : "unique",
+		"is_active" : true
+	},
+	{
+		"product_id" : "44de1623-f349-416c-9fc0-2de0502f5044",
+		"title" : "KNEE WRAPS (PAIR)",
+		"description" : "Designed for powerful compression and rebound, the RPE Knee Wraps deliver secure joint support during squats and heavy leg training. At 200cm long, they give you full control over tightness and wrapping style—whether you prefer competition-level tension or everyday training support. Crafted from premium elastic with reinforced stitching and a strong Velcro closure, they provide a locked-in, durable fit that stays put every session.",
+		"price" : 500.00,
+		"price_after_discount" : 449.00,
+		"collection" : "unique",
+		"is_active" : true
+	},
+	{
+		"product_id" : "113cfb30-5459-4892-9eef-a7136cc71ed8",
+		"title" : "WRIST WRAPS (PAIR)",
+		"description" : "Built for serious lifters, the RPE Wrist Wraps deliver firm wrist support and stability during pressing and heavy lifts. At 70cm long, they let you control tightness for the perfect wrap—secure enough for max sets, flexible enough for comfort. Made with heavy-duty elastic, reinforced stitching, and a strong hook-and-loop closure for a tight, reliable fit every session.",
+		"price" : 400.00,
+		"price_after_discount" : 199.00,
+		"collection" : "unique",
+		"is_active" : true
+	},
+	{
+		"product_id" : "f5ee26b0-b4fa-44d1-bc56-0ba3fff7aaec",
+		"title" : "HAND CUFFS (2 PIECES)",
+		"description" : "The RPE Gear Hand Cuffs are designed for athletes who want maximum grip support and comfort ,these padded cuffs securely wrap around your wrists and attach to cable machines, allowing you to focus on your target muscles instead of your grip.",
+		"price" : 319.00,
+		"price_after_discount" : 0.00,
+		"collection" : "unique",
+		"is_active" : true
+	}
+]}

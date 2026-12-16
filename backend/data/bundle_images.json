@@ -1,0 +1,18 @@
+{
+  "bundle_images": [
+    {
+      "image_id": 1,
+      "bundle_id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c01",
+      "key": "bundles/68521f28-7b42-4b53-a0c3-11645e2bd3c9.webp",
+      "url": "https://pub-c9f12f5796024d218fea012d847be7b0.r2.dev/bundles/68521f28-7b42-4b53-a0c3-11645e2bd3c9.webp",
+      "position": 1
+    },
+    {
+      "image_id": 2,
+      "bundle_id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c02",
+      "key": "bundles/49f2d1be-108d-4594-a71a-3a8949bfc41f.webp",
+      "url": "https://pub-c9f12f5796024d218fea012d847be7b0.r2.dev/bundles/49f2d1be-108d-4594-a71a-3a8949bfc41f.webp",
+      "position": 1
+    }
+  ]
+}

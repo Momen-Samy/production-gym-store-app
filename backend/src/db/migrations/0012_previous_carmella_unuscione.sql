@@ -1,0 +1,1 @@
+ALTER TABLE "shop_schema"."orders" ADD COLUMN "status_updated_by_name" varchar(100);

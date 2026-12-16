@@ -1,0 +1,1 @@
+ALTER TABLE "shop_schema"."user" ADD COLUMN "is_anonymous" boolean DEFAULT false;

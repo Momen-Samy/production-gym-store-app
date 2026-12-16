@@ -1,0 +1,21 @@
+{
+  "name": "ox-gym-store",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @ox/backend --filter @ox/frontend dev",
+    "build": "pnpm --filter @ox/backend build && pnpm --filter @ox/frontend build",
+    "start": "pnpm --filter @ox/frontend start",
+    "test": "pnpm --filter @ox/backend test:unit",
+    "test:e2e": "pnpm --filter @ox/frontend test:e2e",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm --filter @ox/frontend lint",
+    "db:migrate": "pnpm --filter @ox/backend migrate",
+    "db:seed": "pnpm --filter @ox/backend seed",
+    "db:reset": "pnpm --filter @ox/backend db:reset"
+  }
+}

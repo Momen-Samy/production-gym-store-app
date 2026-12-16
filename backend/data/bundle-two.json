@@ -1,0 +1,14 @@
+{
+  "title": "All Wraps Bundle",
+  "description": "All Wraps Bundle description",
+  "price": 1650,
+  "priceAfterDiscount": 1099,
+  "collection": "unique",
+  "isActive": true,
+  "variantIds": [
+    "5c9e269b-aecb-4efd-8ab3-a0cf0f22a267",
+    "57f64e00-610f-4cff-9cd0-26e58f4a179e",
+    "ed976c12-b660-4f39-91d1-f0fc691e1718",
+    "228914ed-71be-407c-b8ff-fb7fbf7ad7af"
+  ]
+}

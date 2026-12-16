@@ -1,0 +1,171 @@
+{
+"product_images": [
+	{
+		"image_id" : 1,
+		"product_id" : "cfbb7efb-1e41-4fb2-8f4a-05d9c2e544c3",
+		"key" : "products\/7c95e47e-a0ad-4ad0-8960-c5b980fe6511.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/7c95e47e-a0ad-4ad0-8960-c5b980fe6511.webp",
+		"position" : 1
+	},
+	{
+		"image_id" : 2,
+		"product_id" : "cfbb7efb-1e41-4fb2-8f4a-05d9c2e544c3",
+		"key" : "products\/e1177de1-8099-4c5f-aa04-f9d9bb97d370.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/e1177de1-8099-4c5f-aa04-f9d9bb97d370.webp",
+		"position" : 2
+	},
+	{
+		"image_id" : 3,
+		"product_id" : "cfbb7efb-1e41-4fb2-8f4a-05d9c2e544c3",
+		"key" : "products\/0b746046-5ca5-48d1-874b-b80b01889ffe.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/0b746046-5ca5-48d1-874b-b80b01889ffe.webp",
+		"position" : 3
+	},
+	{
+		"image_id" : 4,
+		"product_id" : "cfbb7efb-1e41-4fb2-8f4a-05d9c2e544c3",
+		"key" : "products\/18b430e5-6270-4928-b61d-f3f67656287f.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/18b430e5-6270-4928-b61d-f3f67656287f.webp",
+		"position" : 4
+	},
+	{
+		"image_id" : 5,
+		"product_id" : "cfbb7efb-1e41-4fb2-8f4a-05d9c2e544c3",
+		"key" : "products\/aa6e05ec-1847-4acc-a0c5-73d6a3385d10.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/aa6e05ec-1847-4acc-a0c5-73d6a3385d10.webp",
+		"position" : 5
+	},
+	{
+		"image_id" : 6,
+		"product_id" : "cfbb7efb-1e41-4fb2-8f4a-05d9c2e544c3",
+		"key" : "products\/60d4c336-bd46-4676-8695-b5fd7bb280e3.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/60d4c336-bd46-4676-8695-b5fd7bb280e3.webp",
+		"position" : 6
+	},
+	{
+		"image_id" : 7,
+		"product_id" : "cfbb7efb-1e41-4fb2-8f4a-05d9c2e544c3",
+		"key" : "products\/26376980-3122-44d0-8e8b-ea43bd9e87b7.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/26376980-3122-44d0-8e8b-ea43bd9e87b7.webp",
+		"position" : 7
+	},
+	{
+		"image_id" : 8,
+		"product_id" : "cfbb7efb-1e41-4fb2-8f4a-05d9c2e544c3",
+		"key" : "products\/f99f0908-df23-469a-bb36-45e49d50c19e.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/f99f0908-df23-469a-bb36-45e49d50c19e.webp",
+		"position" : 8
+	},
+	{
+		"image_id" : 9,
+		"product_id" : "536bfcfe-e170-4065-b39f-9c5d4aa06c90",
+		"key" : "products\/aa463592-8536-45fb-8588-8d16564a1b1b.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/aa463592-8536-45fb-8588-8d16564a1b1b.webp",
+		"position" : 1
+	},
+	{
+		"image_id" : 10,
+		"product_id" : "536bfcfe-e170-4065-b39f-9c5d4aa06c90",
+		"key" : "products\/273a8d13-e098-4cac-ab84-d135c2edbfe6.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/273a8d13-e098-4cac-ab84-d135c2edbfe6.webp",
+		"position" : 2
+	},
+	{
+		"image_id" : 11,
+		"product_id" : "536bfcfe-e170-4065-b39f-9c5d4aa06c90",
+		"key" : "products\/63b0d7ad-4da7-4187-9395-05707c940a59.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/63b0d7ad-4da7-4187-9395-05707c940a59.webp",
+		"position" : 3
+	},
+	{
+		"image_id" : 12,
+		"product_id" : "536bfcfe-e170-4065-b39f-9c5d4aa06c90",
+		"key" : "products\/cbc5d2ab-5651-466d-b75b-73b4dfb0a613.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/cbc5d2ab-5651-466d-b75b-73b4dfb0a613.webp",
+		"position" : 4
+	},
+	{
+		"image_id" : 13,
+		"product_id" : "536bfcfe-e170-4065-b39f-9c5d4aa06c90",
+		"key" : "products\/057a1b78-319a-4cf6-bf52-af47b41556c4.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/057a1b78-319a-4cf6-bf52-af47b41556c4.webp",
+		"position" : 5
+	},
+	{
+		"image_id" : 14,
+		"product_id" : "536bfcfe-e170-4065-b39f-9c5d4aa06c90",
+		"key" : "products\/03af4300-af9d-455c-9e12-ade8e0c49d77.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/03af4300-af9d-455c-9e12-ade8e0c49d77.webp",
+		"position" : 6
+	},
+	{
+		"image_id" : 15,
+		"product_id" : "536bfcfe-e170-4065-b39f-9c5d4aa06c90",
+		"key" : "products\/94ce6182-bc53-4e7c-b9bb-24d523f4b2c2.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/94ce6182-bc53-4e7c-b9bb-24d523f4b2c2.webp",
+		"position" : 7
+	},
+	{
+		"image_id" : 16,
+		"product_id" : "44de1623-f349-416c-9fc0-2de0502f5044",
+		"key" : "products\/2beeaed4-216f-4a01-9289-460316aa96b9.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/2beeaed4-216f-4a01-9289-460316aa96b9.webp",
+		"position" : 1
+	},
+	{
+		"image_id" : 17,
+		"product_id" : "44de1623-f349-416c-9fc0-2de0502f5044",
+		"key" : "products\/b8b5faaa-22ae-4b05-ba68-c8d29f690a1e.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/b8b5faaa-22ae-4b05-ba68-c8d29f690a1e.webp",
+		"position" : 2
+	},
+	{
+		"image_id" : 18,
+		"product_id" : "44de1623-f349-416c-9fc0-2de0502f5044",
+		"key" : "products\/ea994b1c-e51c-46e8-802d-ab86bdf2ad4a.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/ea994b1c-e51c-46e8-802d-ab86bdf2ad4a.webp",
+		"position" : 3
+	},
+	{
+		"image_id" : 19,
+		"product_id" : "44de1623-f349-416c-9fc0-2de0502f5044",
+		"key" : "products\/44c9fdc5-bbf0-42db-a70e-b3bdc4223a85.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/44c9fdc5-bbf0-42db-a70e-b3bdc4223a85.webp",
+		"position" : 4
+	},
+	{
+		"image_id" : 20,
+		"product_id" : "44de1623-f349-416c-9fc0-2de0502f5044",
+		"key" : "products\/80087c99-e459-4f12-a811-c2cc6f0f6468.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/80087c99-e459-4f12-a811-c2cc6f0f6468.webp",
+		"position" : 5
+	},
+	{
+		"image_id" : 21,
+		"product_id" : "44de1623-f349-416c-9fc0-2de0502f5044",
+		"key" : "products\/1e983939-de00-49d3-9320-47dbe390c19f.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/1e983939-de00-49d3-9320-47dbe390c19f.webp",
+		"position" : 6
+	},
+	{
+		"image_id" : 22,
+		"product_id" : "113cfb30-5459-4892-9eef-a7136cc71ed8",
+		"key" : "products\/d50e67d0-25c1-4099-9160-9f2e621af210.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/d50e67d0-25c1-4099-9160-9f2e621af210.webp",
+		"position" : 1
+	},
+	{
+		"image_id" : 23,
+		"product_id" : "113cfb30-5459-4892-9eef-a7136cc71ed8",
+		"key" : "products\/38967e66-ee72-4720-a4e4-f51c25f94d66.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/38967e66-ee72-4720-a4e4-f51c25f94d66.webp",
+		"position" : 2
+	},
+	{
+		"image_id" : 24,
+		"product_id" : "f5ee26b0-b4fa-44d1-bc56-0ba3fff7aaec",
+		"key" : "products\/7da580f3-bd3e-49cc-8281-d631e4bda6a4.webp",
+		"url" : "https:\/\/pub-c9f12f5796024d218fea012d847be7b0.r2.dev\/products\/7da580f3-bd3e-49cc-8281-d631e4bda6a4.webp",
+		"position" : 1
+	}
+]}

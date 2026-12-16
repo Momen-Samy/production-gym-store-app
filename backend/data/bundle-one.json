@@ -1,0 +1,12 @@
+{
+  "title": "HER Power Bundle",
+  "description": "HER Power Bundle description",
+  "price": 1650,
+  "priceAfterDiscount": 1099,
+  "collection": "unique",
+  "isActive": true,
+  "variantIds": [
+    "5c9e269b-aecb-4efd-8ab3-a0cf0f22a267",
+    "b6ccbe95-42b1-4534-a84d-90d15abd61b4"
+  ]
+}

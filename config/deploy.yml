@@ -1,0 +1,91 @@
+# Kamal 2 deploy config: https://kamal-deploy.org/docs/configuration/overview/
+# Replace every <...> value, then follow DEPLOY.md. Secrets live in .kamal/secrets (never committed).
+
+service: ox-gym-store
+
+# The image is built from ./Dockerfile and pushed to GitHub's container registry.
+image: momen-samy/ox-gym-store
+
+servers:
+  web:
+    - 146.190.166.134
+
+# kamal-proxy: HTTPS (Let's Encrypt), zero-downtime switch once GET /up returns 200.
+proxy:
+  host: oxgymgear.com
+  ssl: true
+  app_port: 3000
+  forward_headers: true
+  healthcheck:
+    path: /up
+    interval: 3
+    timeout: 5
+
+registry:
+  server: ghcr.io
+  username: momen-samy
+  password:
+    - KAMAL_REGISTRY_PASSWORD
+
+builder:
+  arch: amd64
+
+env:
+  clear:
+    NODE_ENV: production
+    PORT: 3000
+    TRUST_PROXY: 1
+    APP_URL: https://oxgymgear.com
+    CLIENT_ORIGIN: https://oxgymgear.com
+    BETTER_AUTH_URL: https://oxgymgear.com
+    DB_HOST: ox-gym-store-db
+    DB_PORT: 5432
+    DB_USER: ox
+    DB_NAME: ox_gym_store
+    R2_BUCKET_NAME: ox-images
+    R2_PUBLIC_BASE_URL: https://pub-e463a6b31537496c974249b03e82b8eb.r2.dev
+    EMAIL_FROM: "OX Gym Store <no-reply@oxgymgear.com>"
+  secret:
+    - DB_PASSWORD
+    - BETTER_AUTH_SECRET
+    - ADMIN_BOOTSTRAP_EMAIL
+    - ADMIN_BOOTSTRAP_PASSWORD
+    - RESEND_API_KEY
+    - R2_ACCOUNT_ID
+    - R2_ACCESS_KEY_ID
+    - R2_SECRET_ACCESS_KEY
+
+accessories:
+  # Postgres, reachable by the app as ox-gym-store-db. Bound to localhost only, never public.
+  db:
+    image: postgres:18-alpine
+    host: 146.190.166.134
+    port: "127.0.0.1:5432:5432"
+    env:
+      clear:
+        POSTGRES_USER: ox
+        POSTGRES_DB: ox_gym_store
+      secret:
+        - POSTGRES_PASSWORD
+    directories:
+      - data:/var/lib/postgresql
+
+  # Nightly pg_dump to a private R2 bucket (config/backup.sh). Old files are removed by
+  # an R2 lifecycle rule on that bucket (see DEPLOY.md).
+  backup:
+    image: postgres:18-alpine
+    host: 146.190.166.134
+    files:
+      - config/backup.sh:/backup.sh
+    cmd: sh /backup.sh loop
+    env:
+      clear:
+        PGHOST: ox-gym-store-db
+        PGUSER: ox
+        PGDATABASE: ox_gym_store
+        BACKUP_BUCKET: ox-gym-backups
+      secret:
+        - PGPASSWORD
+        - R2_ACCOUNT_ID
+        - AWS_ACCESS_KEY_ID
+        - AWS_SECRET_ACCESS_KEY

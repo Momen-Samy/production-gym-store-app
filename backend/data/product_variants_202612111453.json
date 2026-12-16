@@ -1,0 +1,83 @@
+{
+"product_variants": [
+	{
+		"variant_id" : "5c9e269b-aecb-4efd-8ab3-a0cf0f22a267",
+		"product_id" : "cfbb7efb-1e41-4fb2-8f4a-05d9c2e544c3",
+		"size" : "medium",
+		"color" : "black",
+		"stock" : 15,
+		"is_active" : true
+	},
+	{
+		"variant_id" : "7f14b846-98c4-41b4-8149-d3bde390b689",
+		"product_id" : "cfbb7efb-1e41-4fb2-8f4a-05d9c2e544c3",
+		"size" : "large",
+		"color" : "red",
+		"stock" : 10,
+		"is_active" : true
+	},
+	{
+		"variant_id" : "57f64e00-610f-4cff-9cd0-26e58f4a179e",
+		"product_id" : "536bfcfe-e170-4065-b39f-9c5d4aa06c90",
+		"size" : "medium",
+		"color" : "black",
+		"stock" : 15,
+		"is_active" : true
+	},
+	{
+		"variant_id" : "298856a6-3215-4b36-a67f-1d65a60ea856",
+		"product_id" : "536bfcfe-e170-4065-b39f-9c5d4aa06c90",
+		"size" : "large",
+		"color" : "red",
+		"stock" : 10,
+		"is_active" : true
+	},
+	{
+		"variant_id" : "ed976c12-b660-4f39-91d1-f0fc691e1718",
+		"product_id" : "44de1623-f349-416c-9fc0-2de0502f5044",
+		"size" : "medium",
+		"color" : "black",
+		"stock" : 15,
+		"is_active" : true
+	},
+	{
+		"variant_id" : "ee7b8654-8818-4c6c-b794-9a3011d2b648",
+		"product_id" : "44de1623-f349-416c-9fc0-2de0502f5044",
+		"size" : "large",
+		"color" : "red",
+		"stock" : 10,
+		"is_active" : true
+	},
+	{
+		"variant_id" : "228914ed-71be-407c-b8ff-fb7fbf7ad7af",
+		"product_id" : "113cfb30-5459-4892-9eef-a7136cc71ed8",
+		"size" : "medium",
+		"color" : "black",
+		"stock" : 15,
+		"is_active" : true
+	},
+	{
+		"variant_id" : "4343a2b3-2735-4e1a-8393-18ffca25e445",
+		"product_id" : "113cfb30-5459-4892-9eef-a7136cc71ed8",
+		"size" : "large",
+		"color" : "red",
+		"stock" : 10,
+		"is_active" : true
+	},
+	{
+		"variant_id" : "b6ccbe95-42b1-4534-a84d-90d15abd61b4",
+		"product_id" : "f5ee26b0-b4fa-44d1-bc56-0ba3fff7aaec",
+		"size" : "medium",
+		"color" : "black",
+		"stock" : 15,
+		"is_active" : true
+	},
+	{
+		"variant_id" : "5fa2894a-90df-4699-ade1-ead88d53eb45",
+		"product_id" : "f5ee26b0-b4fa-44d1-bc56-0ba3fff7aaec",
+		"size" : "large",
+		"color" : "red",
+		"stock" : 10,
+		"is_active" : true
+	}
+]}
